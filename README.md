@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi 👋, I'm Subhadip Sahoo
 
-<!--
-**subhadip-sahoo750/subhadip-sahoo750** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student  
+💻 Learning Web Development (MERN Stack)  
 
-Here are some ideas to get you started:
+## 🚀 Skills
+HTML, CSS, JavaScript  
+Tailwind CSS 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently Learning
+- React  
+- Node.js  
+- MongoDB  
+- Data Structures & Algorithms  
+
+## 🎯 Goal
+To become a Full Stack Developer and build real-world projects  
+
+## 📫 Connect
+- GitHub: https://github.com/subhadip-sahoo750
+
+
